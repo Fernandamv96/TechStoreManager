@@ -3,7 +3,7 @@
 [![CI](https://github.com/Fernandamv96/TechStoreManager/actions/workflows/ci.yml/badge.svg)](https://github.com/Fernandamv96/TechStoreManager/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-BD93F9)](LICENSE)
 
-**Demo:** <https://techstore-api-one.vercel.app>
+**Demo:** <https://techstore-web-lac.vercel.app>
 
 ![Panel de TechStore Manager con métricas de inventario](docs/preview.png)
 
